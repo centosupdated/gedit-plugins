@@ -12,7 +12,7 @@
 
 Name:           gedit-plugins
 Version:        3.8.3
-Release:        2%{?dist}
+Release:        4%{?dist}
 Summary:        Plugins for gedit
 
 Group:          Applications/Editors
@@ -97,6 +97,12 @@ glib-compile-schemas %{_datadir}/glib-2.0/schemas &>/dev/null || :
 
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 3.8.3-4
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 3.8.3-3
+- Mass rebuild 2013-12-27
+
 * Tue Jul 16 2013 Matthias Clasen <mclasen@redhat.com> - 3.8.3-2
 - Drop the git plugin (we don't ship libgit2)
 
