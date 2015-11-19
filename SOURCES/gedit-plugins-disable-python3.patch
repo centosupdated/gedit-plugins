@@ -1,5 +1,16 @@
---- gedit-plugins-3.8.1/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in
+--- a/configure.ac
++++ b/configure.ac
+@@ -126,7 +126,7 @@ AM_CONDITIONAL([ENABLE_ZEITGEIST], test
+ # ================================================================
+ if test "x$enable_python" = "xyes"
+ then
+-	AM_PATH_PYTHON(3)
++	AM_PATH_PYTHON
+ 	PLUGINS="$PLUGINS $PY_PLUGINS"
+ 
+ 	# ================================================================
+--- a/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in
++++ b/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -7,8 +18,8 @@
  Module=bracketcompletion
  IAge=3
  _Name=Bracket Completion
---- gedit-plugins-3.8.1/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in
+--- a/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in
++++ b/plugins/bracketcompletion/bracketcompletion.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -16,8 +27,8 @@
  Module=bracketcompletion
  IAge=3
  _Name=Bracket Completion
---- gedit-plugins-3.8.1/plugins/charmap/charmap.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/charmap/charmap.plugin.desktop.in
+--- a/plugins/charmap/charmap.plugin.desktop.in
++++ b/plugins/charmap/charmap.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -25,8 +36,8 @@
  Module=charmap
  IAge=3
  _Name=Character Map
---- gedit-plugins-3.8.1/plugins/charmap/charmap.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/charmap/charmap.plugin.desktop.in.in
+--- a/plugins/charmap/charmap.plugin.desktop.in.in
++++ b/plugins/charmap/charmap.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -34,26 +45,26 @@
  Module=charmap
  IAge=3
  _Name=Character Map
---- gedit-plugins-3.8.1/plugins/codecomment/codecomment.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/codecomment/codecomment.plugin.desktop.in
+--- a/plugins/codecomment/codecomment.plugin.desktop.in
++++ b/plugins/codecomment/codecomment.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
 +Loader=python
  Module=codecomment
  IAge=3
- _Name=Code comment
---- gedit-plugins-3.8.1/plugins/codecomment/codecomment.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/codecomment/codecomment.plugin.desktop.in.in
+ _Name=Code Comment
+--- a/plugins/codecomment/codecomment.plugin.desktop.in.in
++++ b/plugins/codecomment/codecomment.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
 +Loader=python
  Module=codecomment
  IAge=3
- _Name=Code comment
---- gedit-plugins-3.8.1/plugins/colorpicker/colorpicker.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/colorpicker/colorpicker.plugin.desktop.in
+ _Name=Code Comment
+--- a/plugins/colorpicker/colorpicker.plugin.desktop.in
++++ b/plugins/colorpicker/colorpicker.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -61,8 +72,8 @@
  Module=colorpicker
  IAge=3
  _Name=Color Picker
---- gedit-plugins-3.8.1/plugins/colorpicker/colorpicker.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/colorpicker/colorpicker.plugin.desktop.in.in
+--- a/plugins/colorpicker/colorpicker.plugin.desktop.in.in
++++ b/plugins/colorpicker/colorpicker.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -70,8 +81,8 @@
  Module=colorpicker
  IAge=3
  _Name=Color Picker
---- gedit-plugins-3.8.1/plugins/colorschemer/colorschemer.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/colorschemer/colorschemer.plugin.desktop.in
+--- a/plugins/colorschemer/colorschemer.plugin.desktop.in
++++ b/plugins/colorschemer/colorschemer.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -79,8 +90,8 @@
  Module=colorschemer
  IAge=3
  _Name=Color Scheme Editor
---- gedit-plugins-3.8.1/plugins/colorschemer/colorschemer.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/colorschemer/colorschemer.plugin.desktop.in.in
+--- a/plugins/colorschemer/colorschemer.plugin.desktop.in.in
++++ b/plugins/colorschemer/colorschemer.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -88,8 +99,8 @@
  Module=colorschemer
  IAge=3
  _Name=Color Scheme Editor
---- gedit-plugins-3.8.1/plugins/commander/commander.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/commander/commander.plugin.desktop.in
+--- a/plugins/commander/commander.plugin.desktop.in
++++ b/plugins/commander/commander.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -97,8 +108,8 @@
  Module=commander
  IAge=3
  _Name=Commander
---- gedit-plugins-3.8.1/plugins/commander/commander.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/commander/commander.plugin.desktop.in.in
+--- a/plugins/commander/commander.plugin.desktop.in.in
++++ b/plugins/commander/commander.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -106,8 +117,8 @@
  Module=commander
  IAge=3
  _Name=Commander
---- gedit-plugins-3.8.1/plugins/dashboard/dashboard.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/dashboard/dashboard.plugin.desktop.in
+--- a/plugins/dashboard/dashboard.plugin.desktop.in
++++ b/plugins/dashboard/dashboard.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -115,8 +126,8 @@
  Module=dashboard
  IAge=3
  _Name=Dashboard
---- gedit-plugins-3.8.1/plugins/dashboard/dashboard.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/dashboard/dashboard.plugin.desktop.in.in
+--- a/plugins/dashboard/dashboard.plugin.desktop.in.in
++++ b/plugins/dashboard/dashboard.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -124,8 +135,8 @@
  Module=dashboard
  IAge=3
  _Name=Dashboard
---- gedit-plugins-3.8.1/plugins/joinlines/joinlines.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/joinlines/joinlines.plugin.desktop.in
+--- a/plugins/joinlines/joinlines.plugin.desktop.in
++++ b/plugins/joinlines/joinlines.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -133,8 +144,8 @@
  Module=joinlines
  IAge=3
  _Name=Join/Split Lines
---- gedit-plugins-3.8.1/plugins/joinlines/joinlines.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/joinlines/joinlines.plugin.desktop.in.in
+--- a/plugins/joinlines/joinlines.plugin.desktop.in.in
++++ b/plugins/joinlines/joinlines.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -142,8 +153,8 @@
  Module=joinlines
  IAge=3
  _Name=Join/Split Lines
---- gedit-plugins-3.8.1/plugins/multiedit/multiedit.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/multiedit/multiedit.plugin.desktop.in
+--- a/plugins/multiedit/multiedit.plugin.desktop.in
++++ b/plugins/multiedit/multiedit.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -151,8 +162,8 @@
  Module=multiedit
  IAge=3
  _Name=Multi Edit
---- gedit-plugins-3.8.1/plugins/multiedit/multiedit.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/multiedit/multiedit.plugin.desktop.in.in
+--- a/plugins/multiedit/multiedit.plugin.desktop.in.in
++++ b/plugins/multiedit/multiedit.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -160,8 +171,8 @@
  Module=multiedit
  IAge=3
  _Name=Multi Edit
---- gedit-plugins-3.8.1/plugins/smartspaces/smartspaces.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/smartspaces/smartspaces.plugin.desktop.in
+--- a/plugins/smartspaces/smartspaces.plugin.desktop.in
++++ b/plugins/smartspaces/smartspaces.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -169,8 +180,8 @@
  Module=smartspaces
  IAge=3
  _Name=Smart Spaces
---- gedit-plugins-3.8.1/plugins/smartspaces/smartspaces.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/smartspaces/smartspaces.plugin.desktop.in.in
+--- a/plugins/smartspaces/smartspaces.plugin.desktop.in.in
++++ b/plugins/smartspaces/smartspaces.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -178,8 +189,8 @@
  Module=smartspaces
  IAge=3
  _Name=Smart Spaces
---- gedit-plugins-3.8.1/plugins/synctex/synctex.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/synctex/synctex.plugin.desktop.in
+--- a/plugins/synctex/synctex.plugin.desktop.in
++++ b/plugins/synctex/synctex.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -187,8 +198,8 @@
  Module=synctex
  IAge=3
  _Name=SyncTeX
---- gedit-plugins-3.8.1/plugins/synctex/synctex.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/synctex/synctex.plugin.desktop.in.in
+--- a/plugins/synctex/synctex.plugin.desktop.in.in
++++ b/plugins/synctex/synctex.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -196,8 +207,8 @@
  Module=synctex
  IAge=3
  _Name=SyncTeX
---- gedit-plugins-3.8.1/plugins/terminal/terminal.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/terminal/terminal.plugin.desktop.in
+--- a/plugins/terminal/terminal.plugin.desktop.in
++++ b/plugins/terminal/terminal.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -205,8 +216,8 @@
  Module=terminal
  IAge=3
  _Name=Embedded Terminal
---- gedit-plugins-3.8.1/plugins/terminal/terminal.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/terminal/terminal.plugin.desktop.in.in
+--- a/plugins/terminal/terminal.plugin.desktop.in.in
++++ b/plugins/terminal/terminal.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -214,8 +225,8 @@
  Module=terminal
  IAge=3
  _Name=Embedded Terminal
---- gedit-plugins-3.8.1/plugins/textsize/textsize.plugin.desktop.in
-+++ gedit-plugins-3.8.1/plugins/textsize/textsize.plugin.desktop.in
+--- a/plugins/textsize/textsize.plugin.desktop.in
++++ b/plugins/textsize/textsize.plugin.desktop.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -223,8 +234,8 @@
  Module=textsize
  IAge=3
  _Name=Text Size
---- gedit-plugins-3.8.1/plugins/textsize/textsize.plugin.desktop.in.in
-+++ gedit-plugins-3.8.1/plugins/textsize/textsize.plugin.desktop.in.in
+--- a/plugins/textsize/textsize.plugin.desktop.in.in
++++ b/plugins/textsize/textsize.plugin.desktop.in.in
 @@ -1,5 +1,5 @@
  [Plugin]
 -Loader=python3
@@ -232,3 +243,39 @@
  Module=textsize
  IAge=3
  _Name=Text Size
+--- a/plugins/commander/commander/entry.py
++++ b/plugins/commander/commander/entry.py
+@@ -89,7 +89,7 @@ class Entry(Gtk.Box):
+ 
+     def _setup_keybindings(self):
+         css = Gtk.CssProvider()
+-        css.load_from_data(bytes("""
++        css.load_from_data("""
+ @binding-set terminal-like-bindings {
+     unbind "<Control>A";
+ 
+@@ -110,7 +110,7 @@ GtkEntry#gedit-commander-entry {
+     border: 0;
+ }
+ 
+-""", 'utf-8'))
++""")
+ 
+         self._entry.get_style_context().add_provider(css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION)
+ 
+--- a/plugins/commander/commander/info.py
++++ b/plugins/commander/commander/info.py
+@@ -93,11 +93,11 @@ class Info(Gtk.Box):
+         self._sw.set_border_width(6)
+ 
+         css = Gtk.CssProvider()
+-        css.load_from_data(bytes("""
++        css.load_from_data("""
+ .trough {
+     background: transparent;
+ }
+-""", 'utf-8'))
++""")
+ 
+         self._sw.get_vscrollbar().get_style_context().add_provider(css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION)
+ 
